@@ -1,0 +1,70 @@
+#include <physical_layouts.dtsi>
+
+/ {
+    chosen {
+        /delete-property/ zmk,matrix-transform;
+        zmk,physical-layout = &hshs52_layout;
+    };
+
+    hshs52_layout: hshs52_layout {
+        compatible = "zmk,physical-layout";
+        display-name = "Hillside52";
+        transform = <&default_transform>;
+        kscan = <&mock_kscan>;
+
+        // Schematic spacing in 1/100 key units, in default_transform order.
+        keys
+            = <&key_physical_attrs 100 100 0 60 0 0 0>
+            , <&key_physical_attrs 100 100 100 45 0 0 0>
+            , <&key_physical_attrs 100 100 200 15 0 0 0>
+            , <&key_physical_attrs 100 100 300 0 0 0 0>
+            , <&key_physical_attrs 100 100 400 20 0 0 0>
+            , <&key_physical_attrs 100 100 500 35 0 0 0>
+            , <&key_physical_attrs 100 100 950 35 0 0 0>
+            , <&key_physical_attrs 100 100 1050 20 0 0 0>
+            , <&key_physical_attrs 100 100 1150 0 0 0 0>
+            , <&key_physical_attrs 100 100 1250 15 0 0 0>
+            , <&key_physical_attrs 100 100 1350 45 0 0 0>
+            , <&key_physical_attrs 100 100 1450 60 0 0 0>
+            , <&key_physical_attrs 100 100 0 160 0 0 0>
+            , <&key_physical_attrs 100 100 100 145 0 0 0>
+            , <&key_physical_attrs 100 100 200 115 0 0 0>
+            , <&key_physical_attrs 100 100 300 100 0 0 0>
+            , <&key_physical_attrs 100 100 400 120 0 0 0>
+            , <&key_physical_attrs 100 100 500 135 0 0 0>
+            , <&key_physical_attrs 100 100 950 135 0 0 0>
+            , <&key_physical_attrs 100 100 1050 120 0 0 0>
+            , <&key_physical_attrs 100 100 1150 100 0 0 0>
+            , <&key_physical_attrs 100 100 1250 115 0 0 0>
+            , <&key_physical_attrs 100 100 1350 145 0 0 0>
+            , <&key_physical_attrs 100 100 1450 160 0 0 0>
+            , <&key_physical_attrs 100 100 0 260 0 0 0>
+            , <&key_physical_attrs 100 100 100 245 0 0 0>
+            , <&key_physical_attrs 100 100 200 215 0 0 0>
+            , <&key_physical_attrs 100 100 300 200 0 0 0>
+            , <&key_physical_attrs 100 100 400 220 0 0 0>
+            , <&key_physical_attrs 100 100 500 235 0 0 0>
+            , <&key_physical_attrs 100 100 605 262 0 0 0>
+            , <&key_physical_attrs 100 100 845 262 0 0 0>
+            , <&key_physical_attrs 100 100 950 235 0 0 0>
+            , <&key_physical_attrs 100 100 1050 220 0 0 0>
+            , <&key_physical_attrs 100 100 1150 200 0 0 0>
+            , <&key_physical_attrs 100 100 1250 215 0 0 0>
+            , <&key_physical_attrs 100 100 1350 245 0 0 0>
+            , <&key_physical_attrs 100 100 1450 260 0 0 0>
+            , <&key_physical_attrs 100 100 0 360 0 0 0>
+            , <&key_physical_attrs 100 100 100 345 0 0 0>
+            , <&key_physical_attrs 100 100 200 315 0 0 0>
+            , <&key_physical_attrs 100 100 335 358 0 0 0>
+            , <&key_physical_attrs 100 100 440 378 0 0 0>
+            , <&key_physical_attrs 100 100 545 393 0 0 0>
+            , <&key_physical_attrs 100 100 650 420 0 0 0>
+            , <&key_physical_attrs 100 100 800 420 0 0 0>
+            , <&key_physical_attrs 100 100 905 393 0 0 0>
+            , <&key_physical_attrs 100 100 1010 378 0 0 0>
+            , <&key_physical_attrs 100 100 1115 358 0 0 0>
+            , <&key_physical_attrs 100 100 1250 315 0 0 0>
+            , <&key_physical_attrs 100 100 1350 345 0 0 0>
+            , <&key_physical_attrs 100 100 1450 360 0 0 0>;
+    };
+};

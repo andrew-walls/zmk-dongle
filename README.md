@@ -18,3 +18,9 @@ For normal keymap edits, update config/hshs52.keymap and reflash the dongle. To 
 - [ZMK dongle guide](https://zmk.dev/docs/hardware-integration/dongle)
 - [Prospector module](https://github.com/carrefinho/prospector-zmk-module)
 - [beekeeb assembly guide](https://docs.beekeeb.com/build-guide/prospector-zmk-dongle-photo-build-log-and-firmware)
+
+## Optional USB Studio firmware
+
+Choose one dongle UF2 from the firmware ZIP. The original dongle build remains the default. For [ZMK Studio](https://zmk.studio/), use only `hshs52_dongle-prospector-studio.uf2` on the XIAO. If your halves already work with the dongle, double-tap the XIAO reset and copy this file. Leave both halves alone and skip settings_reset to preserve bonds.
+
+Connect Studio by USB to the dongle. Hold NAV and SYM and tap the QWERTY X position to unlock. The diagram uses approximate spacing and follows the 52 switch positions in keymap order. Keep the unlock key accessible. Studio saves edits on the dongle and does not update GitHub. To return to standard firmware, flash the original non-Studio dongle UF2.

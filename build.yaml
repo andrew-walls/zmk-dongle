@@ -2,6 +2,11 @@ include:
   - board: seeeduino_xiao_ble
     shield: hshs52_dongle prospector_adapter
     cmake-args: -DCONFIG_PROSPECTOR_USE_AMBIENT_LIGHT_SENSOR=n -DCONFIG_PROSPECTOR_FIXED_BRIGHTNESS=80
+  - board: seeeduino_xiao_ble
+    shield: hshs52_dongle prospector_adapter hshs52_studio
+    snippet: studio-rpc-usb-uart
+    artifact-name: hshs52_dongle-prospector-studio
+    cmake-args: -DCONFIG_ZMK_STUDIO=y -DCONFIG_PROSPECTOR_USE_AMBIENT_LIGHT_SENSOR=n -DCONFIG_PROSPECTOR_FIXED_BRIGHTNESS=80
   - board: nice_nano_v2
     shield: hshs52_left nice_view_adapter nice_view
     cmake-args: -DCONFIG_ZMK_SPLIT=y -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
